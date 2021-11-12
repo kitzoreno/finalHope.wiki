@@ -117,7 +117,7 @@ Evaluation:
 Describe 2 relevant implications 
 
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.   
-
+Aesthetic =
  
 
 explaining 2 relevant implications 
@@ -125,7 +125,7 @@ explaining 2 relevant implications
  
 
 Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.  
-
+Aesthetics = 
   
 
 Addressing 2 relevant implications 
