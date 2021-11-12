@@ -17,15 +17,6 @@ How do you play the game/ controls?
  Seventhly - When the game starts, try not to crash into the asteroids with your Jet/Spaceship
  Eighthly - If you do touch the asteroid you lose and a black background will show up saying: "Shame Bruh You Trash, your score was" '(what ever score you got)'.
  Ninthly -  to replay the game or restart, press the refresh button and it will let yo go back to the Screen saying 'what is your name?'.
- 
-
-What sprites are involved?  
-
- 
-
-How does each sprite behave?  
-
- 
 
 What variables/ constants will you need?  
 
@@ -117,27 +108,20 @@ Evaluation:
 Describe 2 relevant implications 
 
 Functionality = ensuring that the program functions consistently in all cases without bugs or ambiguity.   
-Aesthetic =
+Aesthetic = ensuring that the program looks clean and has no glitches when played.
  
 
 explaining 2 relevant implications 
 
- 
-
 Functionality = This is to ensure the users can all consistently get the most out of the experience when using a game or program.  
-Aesthetics = 
+Aesthetics = The user can play the game without any sprites missing and the movement of the player is key in the game.
   
 
 Addressing 2 relevant implications 
 
 Functionality = I provided and written instructions alongside the gameCanvas so users know the keys and the goal of the game. I also testing every stage of the game to ensure all bugs were fixed by the time the game was completed. 
+Aesthetics = I have made that all the canvas's and sprite work well together, i made when the spaceship touches the asteroid the game stops and shows the endscreen. To replay the game you must refresh the page.
 
 discussing how the information from planning, testing and trialling of components assisted in the development of a high-quality outcome. 
 
 When building the program the initial planning helped set the larger targets / needs of the program. When using the projects area of GitHub where I created the tickets for the smaller parts steps of the program it was very helpful for the efficiency that the game was made. I was constantly evaluating what are the next small steps that help me stay on track and productive as it stopped me trying to take on a big problem all at once but do smaller steps and this helped me pick up problems and solve them while they were easier to manage. The version control was helpful as I did lose some of my code somehow but that part was in an older version so I was able to go back and get it and incorporate it back into the current file.   
-
- 
-
- 
-
-● usability ● functionality ● aesthetics ● sustainability and future proofing ● end-user consideration 
